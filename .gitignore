@@ -1,0 +1,21 @@
+# Node
+node_modules/
+pnpm-lock.yaml
+
+# Build
+dist/
+build/
+
+# Env
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
